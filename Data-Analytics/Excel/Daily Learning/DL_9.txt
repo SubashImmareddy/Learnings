@@ -1,0 +1,25 @@
+2025-10-06
+
+Time spent: 50min
+
+Time Stamp: 7:53:13
+
+Topic(s):
+Power Query Intro:
+Used to import, clean, and transform data before analysis.
+Follows the ETL process: Extract → Transform → Load.
+Can connect to various sources (Excel, CSV, databases, web, etc.).
+Automates repetitive cleaning steps and makes them reusable.
+Output can be loaded into Excel tables or Power BI models.
+
+Power Query Editor:
+Main workspace for performing all transformations.
+
+Key areas:
+Ribbon: Commands and tools for transformations.
+Queries Pane: Lists all queries.
+Data Preview: Displays current data after each step.
+Applied Steps Pane: Tracks all actions applied.
+Common transformations: remove columns/rows, filter data, change data types, rename headers, sort, and group data.
+Steps are non-destructive — you can edit or delete them anytime.
+Each step generates M code automatically in the background.

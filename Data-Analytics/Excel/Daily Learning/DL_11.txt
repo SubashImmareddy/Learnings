@@ -1,0 +1,50 @@
+2025-10-09
+
+Time spent: 66min
+
+Time Stamp: 10:09:36
+
+Topic(s):
+
+Power Pivot – Intro
+Purpose: Extend Excel’s data modeling power; handle large datasets efficiently.
+Core Idea: Create relationships between tables (like in databases).
+
+Key Components:
+Data Model: Storage engine for connected tables.
+Relationships: Replace VLOOKUP with table joins.
+Measures: Calculations using DAX (Dynamic Analysis Expressions).
+Why Use It: Better performance, reusable calculations, easier BI reporting.
+
+Power Pivot Window:
+Access: Excel → Power Pivot tab → Manage.
+
+View:
+Data View: Like a table – shows raw data.
+Diagram View: Visual table relationships (drag-drop relationships).
+
+Core Actions:
+Import from multiple sources (Excel, SQL, CSV, etc.).
+Create calculated columns & measures.
+Manage relationships (one-to-many, many-to-one).
+Set data types, hierarchies, and formatting.
+
+Pro Tip: Avoid calculated columns when possible — they bloat the model. Use measures instead.
+
+DAX – Intro
+DAX = Data Analysis Expressions (formulas for Power Pivot, Power BI, SSAS).
+Used For: Calculated columns, measures, calculated tables.
+Syntax Similar To: Excel formulas — but context-aware (filters + rows).
+
+Key Concepts:
+Row Context: Calculations on each row (like a loop).
+Filter Context: Filters applied to data in visuals or calculations.
+Context Transition: When row context becomes filter context (via CALCULATE).
+Common Functions:
+Aggregations: SUM(), AVERAGE(), COUNTROWS().
+Filters: CALCULATE(), FILTER().
+Time Intelligence: TOTALYTD(), SAMEPERIODLASTYEAR().
+
+Example:
+Total Sales = SUM(Sales[Amount])
+Sales LY = CALCULATE([Total Sales], SAMEPERIODLASTYEAR(Calendar[Date]))

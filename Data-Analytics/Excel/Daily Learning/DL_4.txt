@@ -1,0 +1,27 @@
+2025-09-14
+
+Time spent:66min
+
+Time Stamp: 4:09:29
+
+Topic(s):
+
+Charts (Intro, Advanced, Statistics)
+Intro: Insert → Chart → pick type (Column, Line, Pie, etc.). Use chart elements (titles, labels, legend) for clarity.
+Advanced: Combo charts (mix line + bar), secondary axis for different scales, custom chart templates.
+Statistics: Trendlines (linear, exponential, moving avg.), error bars, data labels with percentages/values. Use for data analysis, not just visuals.
+
+Sparklines:
+Mini-charts in a cell (Insert → Sparklines).
+Types: Line, Column, Win/Loss.
+Good for quick trend comparisons across rows.
+
+Tables:
+Convert range → Table (Ctrl+T).
+Benefits: Auto-expanding ranges, easy filtering/sorting, structured references.
+Table Styles = quick formatting + banded rows/columns.
+
+Formatting
+Conditional Formatting: highlight cells based on rules (greater than, duplicates, top/bottom, custom formulas).
+Number Formatting: currency, percentages, custom formats (e.g. "Qtr" #).
+Cell Styles: consistency + themes.

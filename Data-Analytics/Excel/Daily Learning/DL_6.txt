@@ -1,0 +1,58 @@
+2025-09-17
+
+Time spent: 46min
+
+Time Stamp: 5:26:00
+
+Topic(s):
+Project #1 – Excel Salary Dashboard
+
+Collaboration Features
+- Co-authoring: Multiple users can edit the workbook in real time.
+- Comments & Notes: Used for context, discussion, and clarification.
+- Sharing: Shared via OneDrive/SharePoint for live updates instead of static email attachments.
+- Permissions: Controlled access levels (view, edit, restrict ranges).
+- Version History: Ability to roll back to earlier file states if needed.
+
+------------------------------------------------------------
+
+Project Overview
+This project involved building an interactive Excel Salary Dashboard to analyze job-related salary data. 
+The dashboard provides insights into pay distributions across roles, departments, and other dimensions.
+
+------------------------------------------------------------
+
+Key Steps & Learnings
+- Data Preparation: Cleaned and formatted salary data for consistency.
+- Tables: Structured ranges were created to enable easier filtering and sorting.
+- Charts: Built visuals (bar, pie, etc.) to show salary distributions.
+- Conditional Formatting: Highlighted outliers (e.g., unusually high or low salaries).
+- Interactivity: Added slicers and dropdowns for filtering by department and role.
+
+------------------------------------------------------------
+
+Dashboard Build
+- Layout Planning: Organized sections for KPIs, charts, and filters.
+- KPIs: Displayed key salary metrics including average, highest, lowest, and median.
+- PivotTables: Summarized salary data dynamically by department and role.
+- PivotCharts: Linked with slicers for interactive exploration.
+- Sparklines: Showed salary trends per role/department in a compact format.
+- Formatting: Ensured consistent styles, readable labels, and clear legends.
+
+------------------------------------------------------------
+
+Sharing & Protection
+- Cloud Storage: Saved to OneDrive/SharePoint for real-time collaboration.
+- Shared Links: Granted edit/view access as needed.
+- Protection: Locked formulas and sheets to prevent accidental changes.
+- Comments: Enabled threaded discussions directly in the workbook.
+- Export Options: Available in both Excel (interactive) and PDF (static reporting).
+
+------------------------------------------------------------
+
+Conclusion
+This completed Salary Dashboard demonstrates how Excel can be used to combine data preparation, 
+visualization, interactivity, and collaboration features into a single reporting solution. 
+It provides valuable insights into salary trends while also showcasing best practices 
+for sharing and protecting analytical workbooks.
+

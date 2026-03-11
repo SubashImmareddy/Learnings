@@ -1,0 +1,54 @@
+Excel Salary Dashboard
+
+Introduction:
+This project is an Excel-based salary dashboard designed to help job seekers analyze salaries for data-related jobs. The goal is to provide insights into salary ranges across job titles, countries, and job types, enabling users to evaluate compensation fairly.
+The dataset comes from real-world 2023 data science job postings. It contains information on job titles, salaries, locations, and skills.
+
+Dashboard File:
+The final dashboard is provided in:
+https://github.com/SubashImmareddy/Data-Analytics-Journey/blob/main/Project/ExcelProject_1/Salary_Dashboard.xlsx
+
+Excel Skills Used:
+
+The following Excel techniques were used to build and analyze the dashboard:
+Charts, Formulas and Functions, Data Validation, Dataset
+
+The dataset includes detailed job information such as:
+Job titles, Salaries, Locations, Skills, Dashboard Build, Charts, Job Title Salaries (Bar Chart)
+
+Horizontal bar chart for clear comparison of median salaries.
+Sorted by descending salary to highlight high-paying roles.
+
+Key insight: senior roles and engineering jobs generally earn more than analyst positions.
+Country Median Salaries (Map Chart) Median salaries plotted by country.
+Color-coded to show high and low salary regions.
+
+Key insight: clear visualization of global salary disparities.
+Formulas and Functions
+Median Salary by Job Titles
+=MEDIAN(
+IF(
+    (jobs[job_title_short]=A2)*
+    (jobs[job_country]=country)*
+    (ISNUMBER(SEARCH(type,jobs[job_schedule_type])))*
+    (jobs[salary_year_avg]<>0),
+    jobs[salary_year_avg]
+)
+)
+Filters by job title, country, and job type.
+Returns the median salary, excluding missing or invalid values.
+
+Count of Job Schedule Type
+=FILTER(J2#,(NOT(ISNUMBER(SEARCH("and",J2#))+ISNUMBER(SEARCH(",",J2#))))*(J2#<>0))
+Creates a clean, unique list of job schedule types.
+Excludes invalid entries (e.g., values containing “and” or commas).
+
+Data Validation:
+Implemented dropdown filters for Job Title, Country, and Type.
+Prevents incorrect entries and ensures consistent filtering.
+Enhances dashboard usability.
+
+Conclusion:
+This Excel salary dashboard provides clear insights into how salaries vary across roles, countries, and job types. It allows job seekers to benchmark compensation expectations and make informed career decisions.
+
+By combining charts, formulas, and data validation, the dashboard demonstrates practical Excel techniques for real-world data analysis.

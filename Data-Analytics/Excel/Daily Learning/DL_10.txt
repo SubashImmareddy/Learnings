@@ -1,0 +1,22 @@
+2025-10-07
+
+Time spent: 70min
+
+Time Stamp: 9:03:00
+
+Topic(s):
+
+Advanced Transformations:
+Techniques for complex data manipulation beyond basic filtering and sorting.
+Includes grouping, pivot/unpivot, custom columns, and conditional logic.
+Often used to prepare data for analytics or reporting.
+
+Append vs Merge:
+Append: Combines tables vertically (adds more rows). Structure must match.
+Merge: Combines tables horizontally (adds more columns) based on a common key.
+Choose Append for stacking data, Merge for enriching data.
+
+M Language:
+The functional language behind Power Query.
+Used to define data transformations through expressions and functions.
+Supports custom logic, reusable functions, and advanced query customization.

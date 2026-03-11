@@ -1,0 +1,59 @@
+2025-09-29
+
+Time spent: 68min
+
+Time Stamp: 7:03:05
+
+Topic(s):
+PivotTable Advanced
+Calculated Fields & Items → Create custom formulas directly inside PivotTables (e.g., Profit = Sales - Cost).
+Grouping Data → Group dates (by month/quarter/year) or numeric ranges (e.g., 0–100, 101–200).
+Show Values As → Transform raw numbers into % of Total, Rank, Running Total, % Difference, etc.
+Slicers & Timelines → Visual filters for easier interactivity and quick insights.
+Multiple Consolidation Ranges → Combine data from different tables/ranges into one PivotTable.
+Value Field Settings → Switch between SUM, COUNT, AVERAGE, MEDIAN, etc. for different perspectives.
+Refresh & Data Source Management → Ensure PivotTables stay updated when source data changes.
+
+PivotCharts :
+Linked to PivotTables → Charts update dynamically when PivotTable is filtered/sliced.
+Chart Types → Column, Bar, Line, Pie, Area, Combo (best for comparisons).
+Filtering & Slicers → Interactive chart updates without touching raw data.
+Drill Down/Up → Expand or collapse hierarchical data (e.g., Year → Quarter → Month).
+Limitations → Some custom chart types not supported; formatting resets if field layout changes.
+
+Advanced Data Analysis:
+What-If Analysis Tools
+Scenario Manager: Save/compare multiple input scenarios.
+Goal Seek: Backward calculation (find input that gives desired result).
+Data Tables: Sensitivity analysis (1-variable or 2-variable).
+Solver Add-in → Optimize results by changing multiple variables under constraints (e.g., maximize profit, minimize cost).
+Descriptive Statistics → Mean, Median, Std Dev, Correlation (via Analysis ToolPak).
+Regression Analysis → Identify relationships between dependent/independent variables.
+Forecasting → Use trendlines or Forecast Sheet for predictive insights.
+
+Analysis Add-ins:
+Analysis ToolPak (Excel built-in add-in):
+Provides advanced statistical, engineering, and financial analysis tools.
+Key tools: ANOVA, Correlation, Regression, Descriptive Stats, Histogram, Random Number Generation.
+Solver: Optimization engine (linear, nonlinear, integer programming).
+Power Pivot (if enabled): Handles large datasets, relationships across tables, and DAX formulas for advanced calculations.
+
+Data Tables (Excel)
+Used for what-if analysis.
+Quickly see how changing one or two inputs affects the result of a formula.
+
+Types:
+One-variable data table → changes 1 input, tracks effect on 1+ formulas.
+Two-variable data table → changes 2 inputs, tracks effect on 1 formula.
+Great for sensitivity analysis (e.g., “what if interest rate changes from 5% to 10%?”).
+Limitation: works only with up to 2 variables.
+
+Analysis ToolPak (Excel Add-in)
+Built-in add-in for advanced statistical and engineering analysis.
+
+Provides tools like:
+Descriptive statistics
+Regression, t-tests, ANOVA, Correlation, covariance, Fourier analysis, moving averages.
+Saves time by automating complex formulas.
+
+Must be enabled: File → Options → Add-ins → Manage Excel Add-ins → Check Analysis ToolPak.

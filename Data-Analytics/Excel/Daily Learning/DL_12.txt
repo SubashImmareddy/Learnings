@@ -1,0 +1,41 @@
+2025-10-11
+
+Time spent: 50min
+
+Time Stamp: End
+
+Topic(s):
+
+DAX Advanced:
+Learned how to use DAX to create advanced measures in Excel.
+Practiced calculating Median Salary using MEDIAN() and CALCULATE().
+Used DAX to filter salary data based on conditions (e.g., only US jobs).
+
+Project #2 – Salary Analysis
+
+Analyzed 2023 data science job data using Excel tools:
+Power Query (cleaning & transforming).
+Power Pivot (data model + relationships).
+PivotTables & Charts (visual insights).
+
+Key insights:
+More skills = higher pay
+Python, SQL, and cloud tools pay best
+US roles generally offer higher salaries
+Share Project with Git & GitHub
+Pushed Project #2 to GitHub.
+
+Learned how to:
+Create a new Git repo
+Add project files (Excel + images)
+Commit and push changes from local to remote
+
+Document Project with README.md
+
+Wrote a simple README.md to explain:
+What the project is about
+What tools/skills were used
+Key insights and conclusions
+
+Goal: Make the project understandable to anyone visiting the repo
+

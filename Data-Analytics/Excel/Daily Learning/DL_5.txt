@@ -1,0 +1,39 @@
+2025-09-16
+
+Time spent:31min
+
+Time Stamp: 4:40:00
+
+Topic(s):
+Collaboration
+- Co-authoring: multiple people edit the same workbook in real time.
+- Comments & Notes: use for context, discussions, and clarification.
+- Sharing: via OneDrive/SharePoint for live updates instead of static email attachments.
+- Permissions: control access (view, edit, restrict ranges).
+- Version History: roll back to earlier file states if needed.
+
+Project #1 - Salary Dashboard
+- Went through building a salary dashboard (not fully finished yet).
+- Learned steps:
+  - Data prep -> clean and format salary data.
+  - Tables -> structured ranges for easy filtering/sorting.
+  - Charts -> visuals like bar/pie for distributions.
+  - Conditional formatting -> highlight outliers (high/low salaries).
+  - Interactivity -> slicers/dropdowns for department/role.
+- Current status: tried it, a bit messy — will retry tomorrow for a cleaner version.
+
+Project #1: Build Dashboard
+- Covered layout planning: sections (KPIs, charts, filters).
+- Learned about KPIs: average salary, highest, lowest, median.
+- PivotTables: summarize data dynamically by department, role, etc.
+- PivotCharts: link with slicers for interactive visuals.
+- Sparklines: show salary trends by role/department in compact form.
+- Formatting: consistent styles, readable labels, clear legends.
+- Note: practiced steps, but final dashboard not completed yet.
+
+Project #1: Share Projects
+- Save to Cloud (OneDrive/SharePoint) for real-time access.
+- Share Link: grant edit/view access as needed.
+- Protect Workbook: lock formulas or sheets to avoid accidental edits.
+- Comment Threads: allow feedback directly in dashboard.
+- Export Options: PDF for static reporting, Excel for interactive sharing.
